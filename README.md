@@ -1241,6 +1241,10 @@ Here are the extracted citation tables grouped by their respective sections.
 
 #### Search
 
+| Paper | Year |
+| --- | --- |
+| [Over-Searching in Search-Augmented Large Language Models](https://arxiv.org/abs/2601.05503) | EACL 2026 |
+
 
 #### Memory and Planning
 
