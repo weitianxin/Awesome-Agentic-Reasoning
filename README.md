@@ -273,6 +273,7 @@ If you find this repository or paper useful, please consider citing the survey p
 | [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629) | ICLR 2023 |
 | [Toward PDDL Planning Copilot](https://arxiv.org/abs/2509.12987) | 2025 |
 | [ART: Automatic Multi-step Reasoning and Tool-use for Large Language Models](https://arxiv.org/abs/2303.09014) | 2023 |
+| [Spatial Harness: Grounding Spatial Reasoning in Executable World States with Physics Engines](https://arxiv.org/abs/2611.11344) | NeurIPS 2026 |
 
 ##### Optimizing Context for Tool Interaction
 
